@@ -30,14 +30,14 @@
     }
     .circle1 {
         border: 1px solid rgb(173, 17, 17);
-        width: 250px;
-        height: 250px;
+        width: 150px;
+        height: 150px;
         border-radius: 50%;
         display: flex;
         justify-content: center;
         align-items: center;
         position: relative; 
-        animation: spin 50s linear infinite;  
+        animation: spin 120s linear infinite;  
        
     }
     .circle1::before{
@@ -49,20 +49,21 @@
         border: 3px solid transparent;
         /* border: 3px solid white; */
         /* animation: spin 5s linear infinite; */
-        margin-top: 250px;
+        margin-top: 150px;
         background-color: rgb(71, 216, 149);
         box-shadow: 2px 2px 4px 5px rgba(71, 216, 149)
     }
     .circle2 {
         border: 1px solid rgb(114, 43, 1);
-        width: 150px;
-        height: 150px;
+        width: 250px;
+        height: 250px;
         border-radius: 50%;
         display: flex;
         justify-content: center;
         align-items: center;
         position: absolute;
-        animation: spin 70s linear infinite;
+        animation: spin 80s linear infinite;
+        z-index: 1;
     }
    
     .circle2::before{
@@ -74,9 +75,33 @@
         border: 3px solid transparent;
         /* border: 3px solid rgb(238, 180, 180); */
         /* animation: spin 7s linear infinite; */
-        margin-top: 150px;
+        margin-top: 250px;
         background-color: rgb(245, 94, 94);
         box-shadow: 2px 2px 4px 5px rgba(245, 94, 94);
+    }
+    .circle3 {
+        border: 1px solid rgb(100, 231, 100);
+        width: 350px;
+        height: 350px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: absolute;
+        animation: spin 60s linear infinite;
+    }
+    .circle3::before{
+        content: "";
+        position: absolute;
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        border: 3px solid transparent;
+        /* border: 3px solid rgb(238, 180, 180); */
+        /* animation: spin 7s linear infinite; */
+        margin-top: 350px;
+        background-color: rgb(35, 161, 30);
+        box-shadow: 2px 2px 4px 5px rgb(35, 161, 30);
     }
     .sun {
         background-color: rgb(245, 39, 39);
@@ -109,6 +134,8 @@
 
         <div class="circle1"></div>
         <div class="circle2"></div>
+        <div class="circle3"></div>
+        
 
         <div class="sun"></div>
     </div>
